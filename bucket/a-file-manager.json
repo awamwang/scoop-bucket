@@ -1,12 +1,12 @@
 {
-    "version": "0.5.0",
+    "version": "0.6.0",
     "description": "Dual-pane file manager with persistent workspaces, virtual filesystems and one-click AI agent setup.",
     "homepage": "https://software.awam.wang/a-file-manager/",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/awamwang/a-file-manager/releases/download/v0.5.0/A.File.Manager_0.5.0_x64-setup.exe#/dl.7z",
-            "hash": "6dc3e4dadb73c41d2de676f0c1aa43925f68d11605d2b53804f5f0216baea25c"
+            "url": "https://github.com/awamwang/a-file-manager/releases/download/v0.6.0/A.File.Manager_0.6.0_x64-setup.exe#/dl.7z",
+            "hash": "e41f59cecd0cb612e05c7d3830d0276948e775a90baa4b8ce6fdb813f5fa1f66"
         }
     },
     "installer": {
