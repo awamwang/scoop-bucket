@@ -6,7 +6,7 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/awamwang/a-file-manager/releases/download/v0.6.1/A.File.Manager_0.6.1_x64-setup.exe#/dl.7z",
-            "hash": "eba773e80f68dd4a82e92e5ccd38c07bf3219148c48d3bd87e39229b524f192d"
+            "hash": "e91a3fee81b7be936d7ce76fbfb19e579c2a7419aef56cf0c7805340e6c33683"
         }
     },
     "installer": {
